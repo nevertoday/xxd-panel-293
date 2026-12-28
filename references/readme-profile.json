@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 293｜Poetic Little Stamp: keeps the photo and presses its subject into one small artist-made symbol with a story — simple rounded shapes, flat colour blocks and a hand-drawn contour, slightly clumsy, not fully symmetrical and gently exaggerated, perhaps with a tiny expression, a hinted movement or one odd little detail, while staying the original object rather than a new mascot — in coloured pencil, wax pastel, gouache and risograph-like print texture with paper grain, slight bleed and misregistration, in a warm limited palette of warm ivory, misty blue, sage green, soft coral, cream yellow and warm brown from the photo, small in generous whitespace with a short note like a zine or packaging label. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-293 or asks for a poetic naive stamp, sophisticated-naive symbol or risograph art-card mark from a photo.",
-  "short_description": "诗意小章：把照片主体压成旧纸上一枚略笨、带一点小表情的手工诗意小章",
+  "short_description": "圆滚日常物件·蜡笔干擦·搪瓷小托盘：把照片主体压成旧纸上一枚略笨、带一点小表情的手工诗意小章",
   "zh-CN": {
-    "name": "诗意小章",
+    "name": "圆滚日常物件·蜡笔干擦·搪瓷小托盘",
+    "old_name": "诗意小章",
+    "open": "故意把轮廓画歪，色块涂得露纸底，拖鞋和菜篮就成了绘本印记。背景大多退成素纸，留下饱满小图和细字。",
+    "points": [
+      {
+        "title": "不画地砖，花纹浮了出来",
+        "text": "水磨石地面那张，原图里灰柱子立在密拼地砖上。画里省了砖缝和灰底，把柱脚和绿、橘、灰的色块留在纸上。贴地的花纹松开了，成了散开的碎石拼片。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "八颗蛋把菜篮撑小了",
+        "text": "绿篮子装鸡蛋那张，本来挤着十多颗蛋，只画了八颗，颗颗圆鼓鼓地挤在篮里。画得少了，整只塑料菜篮看着就像能端在掌心的小果盘。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "两样东西分工明确：蜡笔干擦的圆润色块抢眼，大片粗纹空白和细字托底。干擦就是笔锋带过纸面、留出粉粒。写提示词时把笔触和颜色收进主体里就行。",
+    "trick_prompt": "米白粗纹纸面留大白，主体画成圆润略歪的蜡笔干擦小图，留出粉粒感；从原图取主色柔和调制，配细手写短句。",
+    "when": "背景杂、主角清楚的日常照：一双拖鞋、一篮鸡蛋、几只杯子。",
     "tagline": "把照片主体压成旧纸上一枚略笨、有一点小表情的诗意小章。",
     "look": "原照片保留；主体被收成简单圆润的形体、扁平色块和手绘轮廓，略笨拙、不完全对称、比例轻微夸张。可以加一点极小的表情、动作暗示或不协调的小细节，但它仍然是原来的那个东西，不变成新的吉祥物。纸上有彩铅、蜡笔、水粉和 Risograph 式的颗粒，轻微渗色和套印偏差，像印在旧纸或艺术卡片上的小图章。颜色温暖有限：暖象牙、雾蓝、鼠尾草绿、柔和珊瑚、奶油黄、暖棕。小章周围留白很大，旁边一句短注像独立小志或包装标签上的字。",
     "traits": ["刻意稚拙", "旧纸图章", "轻微拟人", "丝网颗粒", "诗意留白"],
