@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 293"
   short_description: "圆滚日常物件·蜡笔干擦·搪瓷小托盘：把照片主体压成旧纸上一枚略笨、带一点小表情的手工诗意小章"
-  default_prompt: "Use $xxd-panel-293 to turn my photo into Poetic Little Stamp artwork."
+  default_prompt: "Use $xxd-panel-293 to turn my photo into Rounded Everyday Objects artwork."

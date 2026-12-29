@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 293｜Poetic Little Stamp
+# XXD Panel 293｜Rounded Everyday Objects · Dry Crayon · Small Enamel Tray
 
 **Presses the subject of your photo into one slightly clumsy poetic stamp on old paper, with a tiny expression.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Draw the outlines a little wonky and let the paper show through the colour, and slippers and a vegetable basket take on the look of picture-book marks. The background mostly recedes to plain paper, leaving plump little images and fine lettering.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Skip the tiles, and the pattern emerges"><br><strong>Skip the tiles, and the pattern emerges</strong><br>In the terrazzo floor image, a grey column stands on tightly fitted floor tiles in the original photo. The illustration leaves out the grout lines and grey ground, keeping the column base and the green circle, orange-red rectangle and grey shapes on the paper. The floor pattern opens up into scattered terrazzo fragments.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="Eight eggs make the basket look small"><br><strong>Eight eggs make the basket look small</strong><br>In the image of eggs in a green basket, more than ten eggs are packed together in the original photo, but the illustration shows just eight, each plump and snug in the basket. With fewer eggs, the whole plastic produce basket looks like a little fruit bowl you could hold in your palm.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The two parts have clear jobs: the rounded dry-crayon colour blocks catch the eye, while the broad, rough-textured blank space and fine lettering support them. Dry crayon means dragging the crayon lightly across the paper, leaving a powdery grain. In your prompt, describe the marks and colours as part of the subject.
+
+Copy this line:
+
+> Rough-textured off-white paper with generous blank space; render the subject as a rounded, slightly wonky dry-crayon image, leaving a powdery grain; take the main colours from the original photo and blend them softly; add a short, fine handwritten phrase.
+
+**When to use it:** Everyday photos with a busy background and a clear subject: a pair of slippers, a basket of eggs, a few cups.
+
+**Formerly:** Poetic Little Stamp<br>**Keywords:** Sophisticated naivety · Old-paper stamp · Light personification · Screen-print grain · Poetic whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 293 prompt.
 
-- **What it looks like:** Your photo stays; the subject is gathered into simple rounded shapes, flat colour blocks and a hand-drawn contour, slightly clumsy, not quite symmetrical and gently exaggerated. A tiny expression, a hinted movement or one odd little detail may be added, but it remains the original thing and never becomes a new mascot. The paper shows coloured pencil, wax pastel, gouache and risograph-like grain, slight bleed and misregistration, like a little stamp printed on old paper or an art card. The palette is warm and limited: warm ivory, misty blue, sage green, soft coral, cream yellow and warm brown. Plenty of whitespace surrounds it, with one short note like lettering on a zine or a packaging label.
-- **Keywords:** Sophisticated naivety · Old-paper stamp · Light personification · Screen-print grain · Poetic whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

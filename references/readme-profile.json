@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 293｜Poetic Little Stamp: keeps the photo and presses its subject into one small artist-made symbol with a story — simple rounded shapes, flat colour blocks and a hand-drawn contour, slightly clumsy, not fully symmetrical and gently exaggerated, perhaps with a tiny expression, a hinted movement or one odd little detail, while staying the original object rather than a new mascot — in coloured pencil, wax pastel, gouache and risograph-like print texture with paper grain, slight bleed and misregistration, in a warm limited palette of warm ivory, misty blue, sage green, soft coral, cream yellow and warm brown from the photo, small in generous whitespace with a short note like a zine or packaging label. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-293 or asks for a poetic naive stamp, sophisticated-naive symbol or risograph art-card mark from a photo.",
+  "skill_description": "XXD Panel 293｜Rounded Everyday Objects: keeps the photo and presses its subject into one small artist-made symbol with a story — simple rounded shapes, flat colour blocks and a hand-drawn contour, slightly clumsy, not fully symmetrical and gently exaggerated, perhaps with a tiny expression, a hinted movement or one odd little detail, while staying the original object rather than a new mascot — in coloured pencil, wax pastel, gouache and risograph-like print texture with paper grain, slight bleed and misregistration, in a warm limited palette of warm ivory, misty blue, sage green, soft coral, cream yellow and warm brown from the photo, small in generous whitespace with a short note like a zine or packaging label. Outputs PNG comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-293 or asks for a poetic naive stamp, sophisticated-naive symbol or risograph art-card mark from a photo.",
   "short_description": "圆滚日常物件·蜡笔干擦·搪瓷小托盘：把照片主体压成旧纸上一枚略笨、带一点小表情的手工诗意小章",
   "zh-CN": {
     "name": "圆滚日常物件·蜡笔干擦·搪瓷小托盘",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Poetic Little Stamp",
+    "name": "Rounded Everyday Objects · Dry Crayon · Small Enamel Tray",
+    "old_name": "Poetic Little Stamp",
+    "open": "Draw the outlines a little wonky and let the paper show through the colour, and slippers and a vegetable basket take on the look of picture-book marks. The background mostly recedes to plain paper, leaving plump little images and fine lettering.",
+    "points": [
+      {
+        "title": "Skip the tiles, and the pattern emerges",
+        "text": "In the terrazzo floor image, a grey column stands on tightly fitted floor tiles in the original photo. The illustration leaves out the grout lines and grey ground, keeping the column base and the green circle, orange-red rectangle and grey shapes on the paper. The floor pattern opens up into scattered terrazzo fragments.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "Eight eggs make the basket look small",
+        "text": "In the image of eggs in a green basket, more than ten eggs are packed together in the original photo, but the illustration shows just eight, each plump and snug in the basket. With fewer eggs, the whole plastic produce basket looks like a little fruit bowl you could hold in your palm.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "The two parts have clear jobs: the rounded dry-crayon colour blocks catch the eye, while the broad, rough-textured blank space and fine lettering support them. Dry crayon means dragging the crayon lightly across the paper, leaving a powdery grain. In your prompt, describe the marks and colours as part of the subject.",
+    "trick_prompt": "Rough-textured off-white paper with generous blank space; render the subject as a rounded, slightly wonky dry-crayon image, leaving a powdery grain; take the main colours from the original photo and blend them softly; add a short, fine handwritten phrase.",
+    "when": "Everyday photos with a busy background and a clear subject: a pair of slippers, a basket of eggs, a few cups.",
     "tagline": "Presses the subject of your photo into one slightly clumsy poetic stamp on old paper, with a tiny expression.",
     "look": "Your photo stays; the subject is gathered into simple rounded shapes, flat colour blocks and a hand-drawn contour, slightly clumsy, not quite symmetrical and gently exaggerated. A tiny expression, a hinted movement or one odd little detail may be added, but it remains the original thing and never becomes a new mascot. The paper shows coloured pencil, wax pastel, gouache and risograph-like grain, slight bleed and misregistration, like a little stamp printed on old paper or an art card. The palette is warm and limited: warm ivory, misty blue, sage green, soft coral, cream yellow and warm brown. Plenty of whitespace surrounds it, with one short note like lettering on a zine or a packaging label.",
     "traits": ["Sophisticated naivety", "Old-paper stamp", "Light personification", "Screen-print grain", "Poetic whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "詩のような小さなはんこ",
-    "tagline": "写真の主役を、古い紙に押した、少し不器用で小さな表情のある詩的なはんこにします。",
+    "name": "丸い日用品・クレヨンのかすれ塗り・ホーローの小皿",
+    "old_name": "詩のような小さなはんこ",
+    "open": "輪郭をわざと少しゆがめ、色をかすれさせて紙の目を見せると、スリッパや野菜かごが絵本の挿絵のようになります。背景はほとんど無地の紙にして、ふっくらした小さな絵と細い文字を残します。",
+    "points": [
+      {
+        "title": "タイルを描かず、模様を浮かべる",
+        "text": "テラゾーの床の絵は、元の写真では、細かく敷き詰めたタイルの上に灰色の柱が立っています。絵では目地も灰色の地面も省き、柱の足元と、緑・オレンジ・グレーの色面を紙の上に残しました。床にぴたりとついていた模様がほどけて、散らばる石のかけらのようになっています。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "8個の卵で、かごが小さく見える",
+        "text": "緑のかごに卵を入れた絵では、元は10個以上がぎゅっと詰まっていましたが、絵には8個だけ。どれも丸々として、かごの中で押し合っています。数を減らしたことで、プラスチックの野菜かご全体が、手のひらに載せられそうな小さな果物皿に見えてきます。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "2つの要素の役割をはっきり分けます。クレヨンのかすれ塗りで描いた丸みのある色面を目立たせ、広く残した粗い紙の余白と細い文字で支えます。かすれ塗りは、クレヨンを紙の上にさっと走らせて、粉の粒を残す描き方です。プロンプトでは、筆触と色を主役の中にまとめて書けば十分です。",
+    "trick_prompt": "生成り色の粗い紙に大きな余白。主役は丸みがあり、少しゆがんだ小さな絵としてクレヨンのかすれ塗りで描き、粉の粒を残す。元の写真から主な色を拾って柔らかく調整し、細い手書きの短い一文を添える。",
+    "when": "背景がごちゃついていて、主役がはっきりした日常の写真に。スリッパ1足、卵の入ったかご1つ、カップ数個など。",
+    "tagline": "写真の主役を、古い紙に押した、少し不器用でちょっと表情のある詩的な小さなスタンプにします。",
     "look": "元の写真は残し、主役を単純な丸い形、平塗りの色面、手描きの輪郭にまとめます。少し不器用で、左右は完全には揃わず、比率もわずかに誇張されます。ごく小さな表情、動きの気配、ちょっと不釣り合いな細部を加えることもありますが、あくまで元の物のままで、新しいマスコットにはしません。紙には色鉛筆、クレヨン、ガッシュ、リソグラフのような粒子、軽いにじみ、版ずれがあり、古い紙やアートカードに刷った小さなはんこのようです。色は温かく少数のアイボリー、霧の青、セージグリーン、柔らかなコーラル、クリームイエロー、温かな茶です。まわりの余白は大きく、ZINEやパッケージのラベルのような短い一文が添えられます。",
-    "traits": ["洗練された素朴さ", "古紙のはんこ", "控えめな擬人化", "シルクスクリーンの粒", "詩的な余白"],
+    "traits": ["わざと不器用に", "古い紙のスタンプ", "ささやかな擬人化", "シルクスクリーンの粒子感", "詩的な余白"],
     "good": [
       "小さな表情やしぐさをつけられる物：ティーポット、デスクランプ、郵便ポスト、ブーツ",
       "小さな物語のある日常の瞬間：一列に並ぶアヒル、物干しの洗濯物、雨の中に立つ傘",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "시 같은 작은 도장",
-    "tagline": "사진 속 주인공을 옛 종이에 찍은, 조금 서툴고 작은 표정이 있는 시적인 도장으로 만듭니다.",
+    "name": "동글한 일상 소품 · 크레용 드라이 터치 · 작은 법랑 쟁반",
+    "old_name": "시 같은 작은 도장",
+    "open": "윤곽을 일부러 삐뚤게 그리고 색면은 종이 바탕이 비치게 칠하면, 슬리퍼와 채소 바구니가 그림책 속 도장처럼 보여요. 배경은 대부분 무지 종이처럼 뒤로 물러나고, 꽉 찬 작은 그림과 가는 글씨가 남아요.",
+    "points": [
+      {
+        "title": "바닥 타일은 덜고 무늬는 살리고",
+        "text": "테라초 바닥 그림에서는 원본 사진 속 회색 기둥이 촘촘히 맞물린 바닥 타일 위에 서 있어요. 그림에서는 타일 줄눈과 회색 바탕을 덜어내고 기둥 밑동과 초록, 주황, 회색 색면을 종이 위에 남겼어요. 바닥에 붙어 있던 무늬가 풀어져 흩어진 자갈 조각처럼 보여요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "달걀 여덟 개가 바구니를 작아 보이게",
+        "text": "초록 바구니에 달걀이 담긴 그림에서는 원래 열 개가 넘게 빽빽하던 달걀을 여덟 개만 그렸어요. 하나하나 둥글고 통통하게 바구니 안에 모여 있어요. 수를 줄이니 플라스틱 채소 바구니 전체가 손바닥에 올릴 만한 작은 과일 접시처럼 보여요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "두 요소의 역할이 분명해요. 크레용 드라이 터치로 그린 둥근 색면은 눈에 띄고, 넓고 거친 결의 여백과 가는 글씨는 그림을 받쳐 줘요. 드라이 터치는 크레용 끝을 종이 위로 스치듯 지나가게 해 가루 알갱이를 남기는 기법이에요. 프롬프트를 쓸 때는 필치와 색을 주인공에 담으면 돼요.",
+    "trick_prompt": "거친 결이 느껴지는 미색 종이 바탕에 넓은 여백을 두고, 주인공을 둥글고 살짝 삐뚤한 크레용 드라이 터치의 작은 그림으로 그려 가루 알갱이 느낌을 남기기; 원본 사진에서 주요 색을 가져와 부드럽게 조정하고 가는 손글씨로 짧은 문구 넣기.",
+    "when": "배경은 복잡하지만 주인공은 분명한 일상 사진에 써요. 슬리퍼 한 켤레, 달걀 한 바구니, 컵 몇 개 같은 장면이 잘 맞아요.",
+    "tagline": "사진 속 주인공을 낡은 종이 위에 작은 표정이 담긴, 조금 서툴고 시적인 도장 하나로 눌러 담아요.",
     "look": "원본 사진은 남기고, 주인공을 단순한 둥근 형태, 평면 색면, 손그림 윤곽으로 모읍니다. 조금 서툴고 좌우가 완전히 같지 않으며 비례도 살짝 과장됩니다. 아주 작은 표정, 움직임의 암시, 살짝 어울리지 않는 작은 디테일을 더할 수 있지만, 원래의 그 물건 그대로이고 새 마스코트가 되지는 않습니다. 종이에는 색연필, 크레용, 과슈, 리소그래프 같은 입자와 살짝 번진 색, 판 어긋남이 있어 옛 종이나 아트 카드에 찍은 작은 도장 같습니다. 색은 따뜻하고 몇 가지뿐인 상아색, 안개 파랑, 세이지 그린, 부드러운 코랄, 크림 옐로, 따뜻한 갈색입니다. 주변 여백은 넓고, 독립 잡지나 포장 라벨 같은 짧은 한 줄이 붙습니다.",
-    "traits": ["세련된 서툶", "옛 종이 도장", "절제된 의인화", "실크스크린 입자", "시적인 여백"],
+    "traits": ["일부러 서툰 느낌", "낡은 종이 위의 도장", "은은한 의인화", "실크스크린 입자감", "시적인 여백"],
     "good": [
       "작은 표정이나 몸짓을 줄 수 있는 물건: 찻주전자, 탁상 조명, 우체통, 부츠 한 켤레",
       "작은 이야기가 있는 일상의 순간: 줄지어 가는 오리, 빨랫줄의 옷, 빗속에 선 우산",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "الختم الشعري الصغير",
-    "tagline": "يطبع العنصر الرئيسي في صورتك ختماً شعرياً صغيراً على ورق قديم، فيه شيء من الخرق وتعبير ضئيل.",
+    "name": "أشياء يومية ممتلئة · فرك جاف بالألوان الشمعية · صينية مينا صغيرة",
+    "old_name": "الختم الشعري الصغير",
+    "open": "حين تُرسم الحوافّ بتموّج متعمّد وتُترك مساحات اللون كاشفةً عن الورق، تتحوّل النعال وسلّة الخضار إلى طبعات من كتاب مصوّر. تتراجع الخلفية غالباً إلى ورق بسيط، وتبقى الأشكال الصغيرة الممتلئة والكلمات الدقيقة.",
+    "points": [
+      {
+        "title": "من دون رسم البلاط، ظهرت الزخارف",
+        "text": "في صورة أرضية التيرازو، يظهر عمود رمادي فوق بلاط متراصّ. حُذفت من الرسم فواصل البلاط والأرضية الرمادية، وبقيت قاعدة العمود ومساحات خضراء وبرتقالية ورمادية على الورق. انفكت الزخارف الملتصقة بالأرض، وصارت قطعاً حجرية متناثرة.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "ثماني بيضات جعلت السلّة تبدو أصغر",
+        "text": "في صورة سلّة خضراء فيها بيض، كان فيها في الأصل أكثر من عشر بيضات، متزاحمة، لكن الرسم أظهر ثماني بيضات فقط، مستديرة ومنتفخة، متقاربة داخل السلّة. وحين قلّ عددها، بدت السلّة البلاستيكية كلها كأنها طبق فاكهة صغير يمكن حمله براحة اليد.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "لكل من العنصرين دور واضح: كتل اللون المستديرة بفرك جاف بالألوان الشمعية تجذب العين، بينما يسندها بياض واسع ذو نسيج خشن وكلمات دقيقة. الفرك الجاف هو تمرير طرف القلم على الورق مع ترك حبيبات اللون. عند كتابة الموجّه، يكفي إدراج أثر القلم والألوان ضمن وصف العنصر الرئيسي.",
+    "trick_prompt": "ورق عاجي ذو نسيج خشن ومساحة بيضاء واسعة؛ العنصر الرئيسي رسم صغير مستدير ومائل قليلاً بفرك جاف بالألوان الشمعية، مع حبيبات لون ظاهرة؛ الألوان الرئيسية مأخوذة من الصورة وممزوجة بدرجات هادئة، مع عبارة قصيرة بخط اليد الدقيق.",
+    "when": "صور يومية خلفيتها مزدحمة وعنصرها الرئيسي واضح: زوج من النعال، سلّة بيض، بضعة أكواب.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة إلى ختم شعري صغير على ورق قديم، بأسلوب طفولي متعمّد البساطة وتعبير خفيف.",
     "look": "تبقى صورتك، ويُجمع العنصر في أشكال مستديرة بسيطة وبقع لونية مسطحة وخط خارجي يدوي، فيه شيء من الخرق وعدم التماثل ومبالغة لطيفة في النِسب. قد يُضاف تعبير صغير جداً أو إيحاء بحركة أو تفصيلة صغيرة غريبة، لكنه يبقى الشيء الأصلي نفسه ولا يتحول إلى تميمة جديدة. على الورق حبيبات الأقلام الملوّنة وأقلام الشمع والغواش وطباعة تشبه الريزوغراف، مع نزيف خفيف وانزياح في التسجيل، كختم صغير مطبوع على ورق قديم أو بطاقة فنية. الألوان دافئة ومحدودة: عاجي دافئ وأزرق ضبابي وأخضر مريمي ومرجاني ناعم وأصفر كريمي وبني دافئ. يحيط به فراغ واسع، ومعه ملاحظة قصيرة كأنها على مجلة مستقلة صغيرة أو بطاقة تغليف.",
-    "traits": ["سذاجة متقنة", "ختم على ورق قديم", "أنسنة خفيفة", "حبيبات الطباعة الحريرية", "فراغ شعري"],
+    "traits": ["بساطة طفولية متعمّدة", "ختم بطابع الورق القديم", "أنسنة خفيفة", "حبيبات ناتجة عن الطباعة بالشاشة الحريرية", "فراغات شاعرية"],
     "good": [
       "أغراض يمكن أن تحمل تعبيراً أو إيماءة صغيرة: إبريق شاي، مصباح مكتب، صندوق بريد، زوج أحذية طويلة",
       "لحظات يومية فيها حكاية صغيرة: بطّ يسير في صف، ملابس على حبل الغسيل، مظلة واقفة تحت المطر",
